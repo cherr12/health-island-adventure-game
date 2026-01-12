@@ -1,0 +1,5 @@
+{
+  "name": "Health Island Adventure",
+  "description": "An interactive 3D game built with React and three.js. Explore Health Island and play mini-games to learn about health and wellness.",
+  "requestFramePermissions": []
+}
